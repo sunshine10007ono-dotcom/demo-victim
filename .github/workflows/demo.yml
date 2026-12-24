@@ -8,6 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses:  sunshine10007ono-dotcom/demo-action@v1
+      - uses:  sunshine10007ono-dotcom/demo-action@58dc70034b1c4ffe60d2930ea6c27fd9f42a0215
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
